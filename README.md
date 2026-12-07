@@ -27,3 +27,7 @@ Expected output:
 | 4 | 7.5 | 7 |
 
 **4. Verify and follow up.** Check the mean: `(4 + 6 + 8 + 12) / 4 = 7.5`. The median is `(6 + 8) / 2 = 7`. Ask Codex: "What happens without na.rm = TRUE?" Both functions return `NA` because the input contains a missing value.
+
+**Tips.** State the task precisely, run the code, and check the output yourself. Excluding missing values is not always appropriate for real analyses. Save prompts and versions, and never share confidential data or API keys. Tested with R 4.5.2.
+
+**References:** [Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/) | [Permissions and security](https://learn.chatgpt.com/docs/agent-approvals-security).
